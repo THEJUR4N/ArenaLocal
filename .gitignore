@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+salida*/
+*.jsonl.gz
+*.replay
+*.log
+*.exe
+*.dll
+*.zip
+*.toml.local
